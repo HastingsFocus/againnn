@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193237291385",
+    "project_id": "againnn-f9edb",
+    "storage_bucket": "againnn-f9edb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193237291385:android:e173d3458bbf0345b41fa8",
+        "android_client_info": {
+          "package_name": "com.example.againnn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL9Grg8G6VFgwiKxf3Vn-uuNOC5CZxHoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
